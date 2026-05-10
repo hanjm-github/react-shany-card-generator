@@ -1,0 +1,32 @@
+# Source and development-only files
+src/
+test/
+.storybook/
+scripts/
+vite.config.ts
+tsconfig.json
+tsconfig.build.json
+
+# Dependency and generated output that should not be packed directly
+node_modules/
+coverage/
+storybook-static/
+rendered-comparison.png
+*.tgz
+
+# Local logs and environment
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+package-lock.json

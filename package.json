@@ -1,0 +1,75 @@
+{
+  "name": "react-shany-card-generator",
+  "version": "0.0.1",
+  "description": "React 아이돌마스터 샤이니 컬러즈 카드 이름 생성기",
+  "homepage": "https://github.com/hanjm-github/react-shany-card-generator",
+  "author": "JongMyeong HAN <jong@myeo.ng> (https://myeo.ng/)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanjm-github/react-shany-card-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hanjm-github/react-shany-card-generator/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "clean": "node ./scripts/clean.mjs",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm run test",
+    "publish:dry-run": "npm publish --dry-run --access public",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "react",
+    "shiny-colors",
+    "card-generator",
+    "idolmaster"
+  ],
+  "dependencies": {
+    "html-to-image": "^1.11.11"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0 || >=19.0.0",
+    "react-dom": ">=18.2.0 || >=19.0.0"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10.3.6",
+    "@storybook/react-vite": "^10.3.6",
+    "@types/node": "^25.6.2",
+    "@types/react": "^19.1.3",
+    "@types/react-dom": "^19.1.3",
+    "@vitejs/plugin-react": "^4.4.1",
+    "jsdom": "^29.1.1",
+    "puppeteer-core": "^24.43.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "storybook": "^10.3.6",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}
